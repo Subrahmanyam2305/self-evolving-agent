@@ -399,11 +399,11 @@ const DatasetUploadPage = () => {
                           selectedDataType === type
                             ? 'bg-blue-600 text-white'
                             : 'bg-gray-800 text-gray-300 hover:bg-gray-700'
-                        } ${isRecommended && selectedDataType !== type ? 'ring-2 ring-blue-500 ring-opacity-50' : ''}
+                        }                         ${isRecommended && selectedDataType !== type ? 'ring-2 ring-blue-500 ring-opacity-50' : ''}
                         ${processingState !== 'idle' ? 'opacity-50 cursor-not-allowed' : ''}`}
                         onClick={() => setSelectedDataType(type as any)}
                       >
-                        {type} {isRecommended && <span className="text-xs">(Recommended)</span>}
+                        {type}
                       </button>
                     );
                   })}
