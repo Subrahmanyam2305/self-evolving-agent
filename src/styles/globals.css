@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 17, 24, 39; /* gray-900 */
+  --foreground: 243, 244, 246; /* gray-100 */
+  --primary: 37, 99, 235; /* blue-600 */
+  --primary-foreground: 255, 255, 255;
+  --secondary: 55, 65, 81; /* gray-700 */
+  --secondary-foreground: 243, 244, 246; /* gray-100 */
+  --accent: 79, 70, 229; /* indigo-600 */
+  --accent-foreground: 255, 255, 255;
+  --muted: 31, 41, 55; /* gray-800 */
+  --muted-foreground: 156, 163, 175; /* gray-400 */
+}
+
+html, body {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+body {
+  color: rgb(var(--foreground));
+  background-color: rgb(var(--background));
+  min-height: 100vh;
+}
+
+@layer components {
+  /* Card components */
+  .card {
+    @apply bg-gray-800 rounded-lg shadow-md overflow-hidden border border-gray-700;
+  }
+
+  .card-header {
+    @apply px-4 py-3 border-b border-gray-700 flex items-center justify-between;
+  }
+
+  .card-body {
+    @apply p-4;
+  }
+
+  .card-footer {
+    @apply px-4 py-3 border-t border-gray-700;
+  }
+
+  /* Button components */
+  .btn {
+    @apply inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors 
+    focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-blue-500 disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .btn-sm {
+    @apply px-2.5 py-1.5 text-xs;
+  }
+
+  .btn-md {
+    @apply px-4 py-2 text-sm;
+  }
+
+  .btn-lg {
+    @apply px-6 py-3 text-base;
+  }
+
+  .btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700 active:bg-blue-800;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-700 text-white hover:bg-gray-600 active:bg-gray-500 border border-gray-600;
+  }
+
+  .btn-outline {
+    @apply border border-gray-600 text-gray-200 hover:bg-gray-700 active:bg-gray-600;
+  }
+
+  /* Badge components */
+  .badge {
+    @apply inline-flex items-center rounded-md px-2 py-1 text-xs font-medium ring-1 ring-inset;
+  }
+
+  .badge-blue {
+    @apply bg-blue-400/10 text-blue-400 ring-blue-400/30;
+  }
+
+  .badge-green {
+    @apply bg-green-400/10 text-green-400 ring-green-400/30;
+  }
+
+  .badge-yellow {
+    @apply bg-yellow-400/10 text-yellow-400 ring-yellow-400/30;
+  }
+
+  .badge-purple {
+    @apply bg-purple-400/10 text-purple-400 ring-purple-400/30;
+  }
+
+  .badge-red {
+    @apply bg-red-400/10 text-red-400 ring-red-400/30;
+  }
+
+  /* Icon styles */
+  .icon-xs {
+    @apply h-3 w-3 flex-shrink-0;
+  }
+
+  .icon-sm {
+    @apply h-4 w-4 flex-shrink-0;
+  }
+
+  .icon-md {
+    @apply h-5 w-5 flex-shrink-0;
+  }
+
+  .icon-lg {
+    @apply h-6 w-6 flex-shrink-0;
+  }
+
+  /* Form elements */
+  .form-input {
+    @apply bg-gray-700 border border-gray-600 rounded py-2 px-3 focus:outline-none focus:ring-1 focus:ring-blue-500 text-white text-sm placeholder-gray-400;
+  }
+}
