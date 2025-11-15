@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import Head from 'next/head';
+import { useRouter } from 'next/router';
 import MainLayout from '@/components/layout/MainLayout';
 import { 
   MicrophoneIcon,
@@ -26,6 +27,8 @@ type TaskItem = {
 };
 
 const TaskCard = ({ task }: { task: TaskItem }) => {
+  const router = useRouter();
+  
   const getProgressColor = () => {
     const progress = task.submissionsSoFar / task.submissionsNeeded;
     if (progress < 0.3) return 'bg-red-500';
@@ -45,6 +48,12 @@ const TaskCard = ({ task }: { task: TaskItem }) => {
         return <PhotoIcon className="h-5 w-5" />;
       default:
         return <DocumentTextIcon className="h-5 w-5" />;
+    }
+  };
+  
+  const handleSubmit = () => {
+    if (task.title === "Talking-Head-(Avatar)-Synthesis") {
+      router.push('/datasets');
     }
   };
   
@@ -82,13 +91,13 @@ const TaskCard = ({ task }: { task: TaskItem }) => {
         </div>
       </div>
       
-      <div className="flex justify-between items-center">
-        <div>
-          <p className="text-xs text-gray-400">Reward per submission</p>
-          <p className="text-lg font-semibold text-white">{task.reward}</p>
+        <div className="flex justify-between items-center">
+          <div>
+            <p className="text-xs text-gray-400">Reward per submission</p>
+            <p className="text-lg font-semibold text-white">{task.reward}</p>
+          </div>
+          <button className="btn-primary" onClick={handleSubmit}>View & Submit</button>
         </div>
-        <button className="btn-primary">View & Submit</button>
-      </div>
     </div>
   );
 };
@@ -102,6 +111,17 @@ const Marketplace = () => {
   const tasks: TaskItem[] = [
     {
       id: 1,
+      title: "Talking-Head-(Avatar)-Synthesis",
+      category: "Video",
+      reward: "Max $10",
+      submissionsNeeded: 100,
+      submissionsSoFar: 22,
+      priority: "High",
+      isUrgent: true,
+      isNew: true
+    },
+    {
+      id: 2,
       title: "Record yourself singing 10 seconds in Tamil",
       category: "Audio",
       reward: "$5",
@@ -112,7 +132,7 @@ const Marketplace = () => {
       isNew: false
     },
     {
-      id: 2,
+      id: 3,
       title: "Write 5 examples of emotional text messages",
       category: "Text",
       reward: "$3",
@@ -123,7 +143,7 @@ const Marketplace = () => {
       isNew: true
     },
     {
-      id: 3,
+      id: 4,
       title: "Record a 15-second weather report video",
       category: "Video",
       reward: "$8",
@@ -134,7 +154,7 @@ const Marketplace = () => {
       isNew: true
     },
     {
-      id: 4,
+      id: 5,
       title: "Provide code examples in Python for data analysis",
       category: "Text",
       reward: "$10",
@@ -145,7 +165,7 @@ const Marketplace = () => {
       isNew: false
     },
     {
-      id: 5,
+      id: 6,
       title: "Submit images of weather conditions (sunny, rainy, etc.)",
       category: "Image",
       reward: "$4",
@@ -156,7 +176,7 @@ const Marketplace = () => {
       isNew: false
     },
     {
-      id: 6,
+      id: 7,
       title: "Record different voice emotions (happy, sad, angry)",
       category: "Audio",
       reward: "$6",
