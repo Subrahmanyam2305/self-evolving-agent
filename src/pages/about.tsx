@@ -7,7 +7,7 @@ const AboutPage = () => {
   return (
     <MainLayout>
       <Head>
-        <title>About the Agent - AgenTech</title>
+        <title>About the Agent - Continual-SEA</title>
       </Head>
       
       <div className="ml-20 md:ml-64">
@@ -51,7 +51,7 @@ const AboutPage = () => {
                 transition={{ delay: 0.3, duration: 0.5 }}
                 className="text-2xl font-bold mb-4"
               >
-                AgenTech: The Self-Evolving AI Assistant
+                Continual-SEA: The Self-Evolving AI Assistant
               </motion.h2>
               
               <motion.p 
@@ -60,7 +60,7 @@ const AboutPage = () => {
                 transition={{ delay: 0.5, duration: 0.5 }}
                 className="text-gray-300 mb-4"
               >
-                AgenTech is a groundbreaking AI agent with the unique ability to identify its own limitations and request specific data to improve itself. By collaborating with human contributors through our marketplace, the agent continuously evolves its capabilities.
+                Continual-SEA is a groundbreaking AI agent with the unique ability to identify its own limitations and request specific data to improve itself. By collaborating with human contributors through our marketplace, the agent continuously evolves its capabilities.
               </motion.p>
               
               <motion.div 
@@ -157,7 +157,7 @@ const AboutPage = () => {
             transition={{ delay: 1.9, duration: 0.5 }}
           >
             <p className="mb-4 text-gray-300">
-              AgenTech is built with safety and ethics at its core. Our approach to AI safety includes:
+              Continual-SEA is built with safety and ethics at its core. Our approach to AI safety includes:
             </p>
             
             <div className="space-y-3">
@@ -228,7 +228,7 @@ const AboutPage = () => {
         </motion.div>
         
         <div className="text-center text-gray-400 text-sm mb-8">
-          <p>© 2023 AgenTech. All rights reserved.</p>
+          <p>© 2023 Continual-SEA. All rights reserved.</p>
           <p className="mt-1">A project created for the Self-Evolving AI Hackathon.</p>
         </div>
       </div>

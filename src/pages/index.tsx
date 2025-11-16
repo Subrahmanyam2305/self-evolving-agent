@@ -125,7 +125,7 @@ const AgentDashboard = () => {
   return (
     <MainLayout>
       <Head>
-        <title>Agent Dashboard - AgenTech</title>
+        <title>Agent Dashboard - Continual-SEA</title>
       </Head>
       
       <div>
@@ -142,7 +142,7 @@ const AgentDashboard = () => {
             </div>
             
             <div className="mt-3 md:mt-0 md:ml-4 text-center md:text-left">
-              <h2 className="text-lg font-semibold">AgenTech Assistant</h2>
+              <h2 className="text-lg font-semibold">Continual-SEA Assistant</h2>
               <p className="text-sm text-gray-400 mt-1">Self-evolving AI Agent</p>
               
               <div className="flex flex-wrap mt-2 gap-2">

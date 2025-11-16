@@ -1,10 +1,10 @@
-# AgenTech: Self-Evolving AI + Human Data Marketplace
+# Continual-SEA: Self-Evolving AI + Human Data Marketplace
 
 A professional UI for a self-evolving AI agent that collaborates with humans through a data marketplace to improve its capabilities.
 
 ## Overview
 
-AgenTech represents an innovative approach to AI improvement through human-AI collaboration. The platform enables:
+Continual-SEA represents an innovative approach to AI improvement through human-AI collaboration. The platform enables:
 
 1. The AI agent to identify its own limitations and request specific data
 2. Humans to contribute data through a marketplace and earn rewards
