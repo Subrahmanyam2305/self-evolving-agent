@@ -97,7 +97,7 @@ const TrainingProgress = () => {
   return (
     <MainLayout>
       <Head>
-        <title>Training Progress - Continual-SEA</title>
+        <title>Training Progress - TRULY-Self-Evolving-Agent</title>
       </Head>
       
       <div className="ml-20 md:ml-64">

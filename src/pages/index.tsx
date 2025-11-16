@@ -90,6 +90,11 @@ const AgentDashboard = () => {
       priority: 'High' as const
     },
     {
+      title: 'Needs training on: Talking-Head-(Avatar)-Synthesis',
+      description: 'Agent needs video examples of talking head avatars with realistic facial expressions and lip synchronization.',
+      priority: 'High' as const
+    },
+    {
       title: 'Needs training on: Emotional Speech',
       description: 'More examples of emotional speech patterns would help the agent respond more naturally.',
       priority: 'Medium' as const
@@ -125,7 +130,7 @@ const AgentDashboard = () => {
   return (
     <MainLayout>
       <Head>
-        <title>Agent Dashboard - Continual-SEA</title>
+        <title>Agent Dashboard - TRULY-Self-Evolving-Agent</title>
       </Head>
       
       <div>
@@ -142,7 +147,7 @@ const AgentDashboard = () => {
             </div>
             
             <div className="mt-3 md:mt-0 md:ml-4 text-center md:text-left">
-              <h2 className="text-lg font-semibold">Continual-SEA Assistant</h2>
+              <h2 className="text-lg font-semibold">TRULY-Self-Evolving-Agent Assistant</h2>
               <p className="text-sm text-gray-400 mt-1">Self-evolving AI Agent</p>
               
               <div className="flex flex-wrap mt-2 gap-2">

@@ -117,6 +117,24 @@ const EvolutionRequests = () => {
     },
     {
       id: 5,
+      name: 'Talking-Head-(Avatar)-Synthesis',
+      skillType: 'Avatar Generation',
+      dataAmount: '80 video samples',
+      timeRemaining: '4 days',
+      rewardBudget: '$600',
+      status: 'Collecting',
+      description: 'The agent needs examples of talking head avatar videos with realistic facial expressions, natural movements, and accurate lip synchronization to improve its video generation capabilities.',
+      reason: 'Current avatar generation lacks realistic facial expressions and proper lip-sync. Users need high-quality avatars for various applications.',
+      requirements: [
+        'Video clips of 5-30 seconds with clear facial features',
+        'Natural facial expressions and head movements',
+        'Accurate lip synchronization with speech',
+        'Various emotions and speaking styles',
+        'Good lighting and minimal background noise'
+      ]
+    },
+    {
+      id: 6,
       name: 'Conversational Humor',
       skillType: 'Conversation',
       dataAmount: '150 dialogue samples',
@@ -137,7 +155,7 @@ const EvolutionRequests = () => {
   return (
     <MainLayout>
       <Head>
-        <title>Evolution Requests - Continual-SEA</title>
+        <title>Evolution Requests - TRULY-Self-Evolving-Agent</title>
       </Head>
       
       <div>

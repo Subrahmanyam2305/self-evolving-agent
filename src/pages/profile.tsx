@@ -155,7 +155,7 @@ const ProfilePage = () => {
   return (
     <MainLayout>
       <Head>
-        <title>User Profile - Continual-SEA</title>
+        <title>User Profile - TRULY-Self-Evolving-Agent</title>
       </Head>
       
       <div className="ml-20 md:ml-64">

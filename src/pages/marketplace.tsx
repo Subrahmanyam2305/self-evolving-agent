@@ -199,7 +199,7 @@ const Marketplace = () => {
   return (
     <MainLayout>
       <Head>
-        <title>Human Tasks Marketplace - Continual-SEA</title>
+        <title>Human Tasks Marketplace - TRULY-Self-Evolving-Agent</title>
       </Head>
       
       <div className="ml-20 md:ml-64">

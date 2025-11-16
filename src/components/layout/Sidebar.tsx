@@ -48,7 +48,7 @@ const Sidebar = () => {
           {!isCollapsed && (
             <div className="flex items-center">
               <div className="h-6 w-6 rounded-full bg-blue-600"></div>
-              <span className="ml-2 text-base font-semibold text-white">Continual-SEA</span>
+              <span className="ml-2 text-base font-semibold text-white">TRULY-Self-Evolving-Agent</span>
             </div>
           )}
           

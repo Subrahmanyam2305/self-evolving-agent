@@ -36,7 +36,7 @@ const SettingsPage = () => {
   return (
     <MainLayout>
       <Head>
-        <title>Settings - Continual-SEA</title>
+        <title>Settings - TRULY-Self-Evolving-Agent</title>
       </Head>
       
       <div className="ml-20 md:ml-64">
