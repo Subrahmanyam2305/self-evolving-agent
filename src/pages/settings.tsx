@@ -36,7 +36,7 @@ const SettingsPage = () => {
   return (
     <MainLayout>
       <Head>
-        <title>Settings - AgenTech</title>
+        <title>Settings - Continual-SEA</title>
       </Head>
       
       <div className="ml-20 md:ml-64">

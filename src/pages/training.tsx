@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import Head from 'next/head';
 import MainLayout from '@/components/layout/MainLayout';
-import { ClockIcon, DocumentChartBarIcon, ArrowUpRightIcon, PlayIcon, VideoCameraIcon } from '@heroicons/react/24/outline';
+import { ClockIcon, DocumentChartBarIcon, ArrowUpRightIcon } from '@heroicons/react/24/outline';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
 
 type TrainingRun = {
@@ -17,11 +17,10 @@ const TrainingProgress = () => {
   const [isTrainingActive, setIsTrainingActive] = useState(true);
   const [trainedModel, setTrainedModel] = useState<string | null>(null);
   const [trainingProgress, setTrainingProgress] = useState(75);
-  const [videoPlaying, setVideoPlaying] = useState<'before' | 'after' | null>(null);
   
-  // Video placeholder URLs
-  const beforeVideoUrl = '/videos/before_training.mp4'; // Placeholder - video doesn't exist yet
-  const afterVideoUrl = '/videos/after_training.mp4';  // Placeholder - video doesn't exist yet
+  // Video URLs from public folder
+  const beforeVideoUrl = '/output_videos/before_training.mp4';
+  const afterVideoUrl = '/output_videos/after_training.mp4';
 
   // Simulate training progress
   useEffect(() => {
@@ -98,15 +97,15 @@ const TrainingProgress = () => {
   return (
     <MainLayout>
       <Head>
-        <title>Training Progress - AgenTech</title>
+        <title>Training Progress - Continual-SEA</title>
       </Head>
       
       <div className="ml-20 md:ml-64">
         <h1 className="text-2xl font-bold mb-6">Training Progress</h1>
         
         {/* Current Training Status */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
-          <div className="lg:col-span-2">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+          <div>
             <div className="bg-gray-800 border border-gray-700 rounded-lg p-4 shadow h-full">
               <div className="flex justify-between items-start mb-4">
                 <h2 className="text-lg font-semibold">Current Training Run</h2>
@@ -219,21 +218,15 @@ const TrainingProgress = () => {
 
                 {activeVideoSection === 'before' ? (
                   <div className="bg-gray-900 rounded-lg overflow-hidden">
-                    <div className="aspect-w-16 aspect-h-9 relative bg-black">
-                      {/* Placeholder for video - in a real app this would be an actual video player */}
-                      <div className="absolute inset-0 flex items-center justify-center">
-                        <div className="text-center">
-                          <VideoCameraIcon className="h-12 w-12 mx-auto text-gray-400 mb-2" />
-                          <p className="text-sm text-gray-400">Pre-training Avatar Video</p>
-                          <div className="mt-3">
-                            <button
-                              className="inline-flex items-center px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white text-sm rounded font-medium transition-colors"
-                            >
-                              <PlayIcon className="h-4 w-4 mr-1" /> Play Video
-                            </button>
-                          </div>
-                        </div>
-                      </div>
+                    <div className="relative bg-black">
+                      <video
+                        className="w-full h-auto"
+                        controls
+                        src={beforeVideoUrl}
+                        preload="metadata"
+                      >
+                        Your browser does not support the video tag.
+                      </video>
                     </div>
                     <div className="p-3">
                       <div className="flex justify-between items-center">
@@ -250,21 +243,15 @@ const TrainingProgress = () => {
                   </div>
                 ) : (
                   <div className="bg-gray-900 rounded-lg overflow-hidden">
-                    <div className="aspect-w-16 aspect-h-9 relative bg-black">
-                      {/* Placeholder for video - in a real app this would be an actual video player */}
-                      <div className="absolute inset-0 flex items-center justify-center">
-                        <div className="text-center">
-                          <VideoCameraIcon className="h-12 w-12 mx-auto text-gray-400 mb-2" />
-                          <p className="text-sm text-gray-400">Post-training Avatar Video</p>
-                          <div className="mt-3">
-                            <button
-                              className="inline-flex items-center px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white text-sm rounded font-medium transition-colors"
-                            >
-                              <PlayIcon className="h-4 w-4 mr-1" /> Play Video
-                            </button>
-                          </div>
-                        </div>
-                      </div>
+                    <div className="relative bg-black">
+                      <video
+                        className="w-full h-auto"
+                        controls
+                        src={afterVideoUrl}
+                        preload="metadata"
+                      >
+                        Your browser does not support the video tag.
+                      </video>
                     </div>
                     <div className="p-3">
                       <div className="flex justify-between items-center">

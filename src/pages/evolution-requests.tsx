@@ -137,7 +137,7 @@ const EvolutionRequests = () => {
   return (
     <MainLayout>
       <Head>
-        <title>Evolution Requests - AgenTech</title>
+        <title>Evolution Requests - Continual-SEA</title>
       </Head>
       
       <div>

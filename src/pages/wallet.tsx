@@ -79,7 +79,7 @@ const Wallet = () => {
   return (
     <MainLayout>
       <Head>
-        <title>Wallet & Rewards - AgenTech</title>
+        <title>Wallet & Rewards - Continual-SEA</title>
       </Head>
       
       <div className="ml-20 md:ml-64">

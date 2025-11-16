@@ -216,7 +216,7 @@ const DatasetUploadPage = () => {
   return (
     <MainLayout>
       <Head>
-        <title>Dataset Uploads - AgenTech</title>
+        <title>Dataset Uploads - Continual-SEA</title>
       </Head>
       
       <div className="ml-20 md:ml-64">
